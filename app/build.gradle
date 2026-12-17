@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.kesseli.tvkids'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.kesseli.tvkids'
+        minSdk 22
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    // chave fixa: permite instalar uma versão nova por cima da anterior
+    signingConfigs {
+        debug {
+            storeFile file('debug.p12'); storeType 'pkcs12'
+            storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android'
+        }
+    }
+}
